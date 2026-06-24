@@ -1,0 +1,94 @@
+.rodape{
+    width: 100%;
+    padding: 35px 16px;
+    background-color: #0A192F;
+}
+
+.containerprincipal{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    text-align: center;
+}
+
+.rodape__container__sobre{
+    width: 100%;
+}
+
+.rodape__logofooter{
+    margin-bottom: 18px;
+}
+
+.rodape__logofooter__img{
+    width: 165px;
+    margin: 0 auto;
+}
+
+.rodape__logofooter__texto__paragrafo,
+.rodape__newsletter p,
+.rodape__coluna li{
+    color: #a8b2c1;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.rodape__coluna h3,
+.rodape__newsletter h3{
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+}
+
+.rodape__coluna ul{
+    list-style: none;
+}
+
+.rodape__coluna li{
+    margin-bottom: 8px;
+}
+
+.rodape__logofooter__iconredessociais{
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.rodape__logofooter__iconredessociais div{
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rodape__logofooter__iconredessociais__icone__img{
+    width: 18px;
+}
+
+.rodape__newsletter input{
+    width: 100%;
+    height: 42px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 5px;
+    padding-left: 15px;
+    color: #ffffff;
+    margin: 12px 0;
+}
+
+.rodape__newsletter button{
+    width: 100%;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}

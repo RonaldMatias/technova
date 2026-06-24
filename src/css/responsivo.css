@@ -1,0 +1,184 @@
+/* TABLET */
+@media screen and (min-width: 768px){
+    .cabecalho{
+        padding: 24px 40px;
+    }
+
+    .cabecalho__logo__imagem{
+        width: 210px;
+    }
+
+    .sobre__container__imgpredio__img{
+        height: 360px;
+    }
+
+    .sobre__container_conteudosobre{
+        padding: 45px 40px;
+    }
+
+    .sobre__container__texto__titulo{
+        font-size: 2.4rem;
+    }
+
+    .sobre__container_conteudosobre__btn{
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .botao__nossosservicos,
+    .botao__saibamais{
+        width: auto;
+    }
+
+    .servicos{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 40px;
+    }
+
+    .servicos__bloco1,
+    .servicos__bloco2,
+    .servicos__bloco3{
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .servicos__bloco3{
+        grid-column: 1 / -1;
+        justify-content: center;
+    }
+
+    .containerprincipal{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+        text-align: left;
+    }
+
+    .rodape__logofooter__img{
+        margin: 0;
+    }
+
+    .rodape__logofooter__iconredessociais{
+        justify-content: flex-start;
+    }
+
+    .rodape__newsletter button{
+        width: auto;
+    }
+}
+
+/* DESKTOP */
+@media screen and (min-width: 1024px){
+    .cabecalho{
+        padding: 32px 60px;
+    }
+
+    .cabecalho__btn__menu{
+        display: none;
+    }
+
+    .menu{
+        width: auto;
+        display: flex;
+        flex-direction: row;
+        position: static;
+        box-shadow: none;
+        gap: 32px;
+    }
+
+    .menu__link{
+        padding: 0;
+        border: none;
+        font-size: 1.1rem;
+    }
+
+    .menu__link:hover{
+        text-decoration: underline;
+        text-decoration-color: #1E90FF;
+        text-decoration-thickness: 2px;
+    }
+
+    .cabecalho__faleconosco{
+        display: block;
+    }
+
+    .sobre__container{
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .sobre__container_conteudosobre{
+        width: 60%;
+        order: 1;
+        padding: 70px 60px;
+        display: flex;
+        align-items: center;
+    }
+
+    .sobre__container__imgpredio{
+        width: 40%;
+        order: 2;
+    }
+
+    .sobre__container__imgpredio__img{
+        height: 100%;
+        min-height: 500px;
+    }
+
+    .sobre__container__texto{
+        max-width: 680px;
+        text-align: left;
+    }
+
+    .sobre__container__texto__titulo{
+        font-size: 3rem;
+    }
+
+    .sobre__container_conteudosobre__btn{
+        justify-content: flex-start;
+    }
+
+    .servicos{
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        padding: 45px 60px;
+    }
+
+    .servicos__bloco3{
+        grid-column: auto;
+    }
+
+    .rodape{
+        padding: 50px 70px;
+    }
+
+    .containerprincipal{
+        grid-template-columns: 1.2fr 1fr 1fr 1.2fr;
+        gap: 50px;
+    }
+}
+
+/* DESKTOP GRANDE */
+@media screen and (min-width: 1280px){
+    .cabecalho{
+        padding: 40px 70px;
+    }
+
+    .cabecalho__logo__imagem{
+        width: 250px;
+    }
+
+    .sobre__container_conteudosobre{
+        width: 65%;
+    }
+
+    .sobre__container__imgpredio{
+        width: 35%;
+    }
+
+    .servicos{
+        gap: 40px;
+    }
+
+    .containerprincipal{
+        gap: 70px;
+    }
+}

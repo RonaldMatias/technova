@@ -1,0 +1,41 @@
+.servicos{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 30px 16px;
+}
+
+.servicos__bloco1,
+.servicos__bloco2,
+.servicos__bloco3{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+    padding: 24px 16px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.servicos__imgservico{
+    width: 90px;
+}
+
+.servicos__bloco1__titulo,
+.servicos__bloco2__titulo,
+.servicos__bloco3__titulo{
+    margin-bottom: 10px;
+    color: #0A192F;
+}
+
+.servicos__bloco1__texto__paragrafo,
+.servicos__bloco2__texto__paragrafo,
+.servicos__bloco3__texto__paragrafo{
+    font-size: 1rem;
+    font-weight: normal;
+    line-height: 1.5;
+    color: #333333;
+}
